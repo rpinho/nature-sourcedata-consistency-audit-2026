@@ -1,0 +1,46 @@
+{
+  "freeze_status": "PRE_DATA_CRYPTOGRAPHIC_FREEZE_LOCKED",
+  "freeze_utc": "2026-12-16T20:50:35Z",
+  "holdout_downloads_prior_to_freeze": 0,
+  "protocol_freeze": {
+    "path": "PROTOCOL_v2_FREEZE.md",
+    "sha256": "e3349fd01799e67596e9bd35ecdae6628b9b6d44a8ce0e2ee9e5d3f2008927f7"
+  },
+  "holdout_plan": {
+    "path": "HOLDOUT_PLAN_v2.md",
+    "sha256": "e9b624aaab032065ce4a81c7c20e45fbd7aadb62b6db500624f5fa970480192f"
+  },
+  "primary_track_locked": {
+    "arm": "Arm A1 - Open-Access Nature Portfolio Source Data (.xlsx)",
+    "seed": 20261217,
+    "target_queried": 3520,
+    "target_n_scan": ">= 1000 scannable .xlsx papers",
+    "max_flagged_audit": 350,
+    "target_unflagged_audit": 200,
+    "scanner_version": "scan_workbook_v2.0.0",
+    "battery_version": "battery_v2.0.0",
+    "core_v2_locked": [
+      "M1",
+      "M2",
+      "M3_inline",
+      "M4"
+    ]
+  },
+  "code_sha256": {
+    "code/battery_v2.py": "e5b6659d99e586382780b85bf90c48d118d812926c7522a80ff886e836435763",
+    "code/build_audit_packets_v2.py": "9493c40a3808f27e9bfe3ec021e8d221e7aff05193b362db642e0d494a433a05",
+    "code/compute_single_kpi_v2.py": "428ed34e832a746341d3e657a8ae80e6037cd324f95d94c31e821211c5d8ca35",
+    "code/exclusion_firewall_v2.py": "6015eebb061ced68a6d8975cf5c93b86ad661f7d679c5d20bb18bac693d6d688",
+    "code/freeze_manifest_v2.py": "ef6003262928dff98bc88ee64094417198057008cae2687a4c1b7a8fdfcb6459",
+    "code/pmc_s3_v2.py": "670d841d85e600300fc2be9977f4e70c430474e38e094687624ac273fccedbc3",
+    "code/privacy_gate_v2.py": "814743c10030f4050e2b3e016b4eeec98630cf0167aebb7079ff8090a7acfcfb",
+    "code/run_holdout_v2.py": "acef674c53896680f28a40b829ae81e7805b3c3effdadcb31f62e33d8b9c156d",
+    "code/scan_workbook_v2.py": "53c9a6df2286c4cae1f7ab6a99606cbed7a7e54e0c050654cce020576ffc781c"
+  },
+  "tests_sha256": {
+    "tests/generate_unseen_v2_suite.py": "dbbe1da0a8ff6cfaec1ff2e63c982733aa8d52ca51483fb50cfdaf0ea7bca098",
+    "tests/test_controls_v2.py": "5c717a411f4b6cc5c8a764559cf80a2cb59566d44ca999de7136a675ef5dcaf5"
+  },
+  "exclusion_manifest_sha256": "c98928fb38a52e44a254a1871fe16e0aff2ce8ef8e8902aacbef8dabddd239f0",
+  "control_validation_sha256": "642114fd97ae7c98f6dbfa67eace676d3d09999cbb6b045278abbdccd46a5fc8"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Nature Portfolio Source Data Discrepancy Census (v2 Single-KPI Study)",
+  "upload_type": "dataset",
+  "version": "2.0.0",
+  "publication_date": "2026-12-16",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Pinho, Ricardo",
+      "orcid": "0009-0006-2744-2599"
+    }
+  ],
+  "description": "<p>Pre-registered single-KPI holdout census measuring the population prevalence of verified displayed arithmetic, labeling, unit, and sequence-copy discrepancies across open-access <em>Nature</em> Portfolio research articles with public Excel (<code>.xlsx</code>) Source Data workbooks (2018-2025).</p><p><strong>Method in one sentence:</strong> All downloadable Excel Source Data workbooks from a disjoint, pre-registered sample of open-access research articles were scanned with a frozen deterministic consistency checker, every flagged paper and a stratified sample of unflagged papers were audited directly against raw cells, formulas, and article Methods/captions, and both strata were combined via two-phase Horvitz-Thompson weighting into one design-unbiased prevalence estimate.</p><p><strong>Headline result:</strong> Across <code>994</code> scannable papers (<code>6,098</code> workbooks) and <code>511</code> audited papers (<code>311/311</code> flagged plus <code>200/683</code> unflagged), the estimated discrepancy prevalence is <strong>10.02%</strong> (<code>n_hat = 99.61 / 994</code>; 95% joint two-phase bootstrap CI <code>[7.69%, 12.54%]</code>, <code>B = 20,000</code>).</p><p><strong>Truthful AI-assistance and scope disclosure:</strong> Ricardo Pinho directed the study design, pre-registration freeze, and verification standards. Phase 2 raw-cell adjudication against Excel values, formulas, and article text was AI-assisted, followed by an independent AI blind-referee audit of <code>115</code> non-benign, <code>E3</code>-flagged, and borderline packets (yielding 3 verified raw-cell adjustments prior to finalization) rather than dual human laboratory review. Classifications describe displayed data and reporting consistency only and never assert author intent, misconduct, or changes to scientific conclusions. No individual paper identifiers (DOIs, PMCIDs, PMIDs, titles, authors, or workbook filenames) are included in this public release.</p>",
+  "keywords": [
+    "open science",
+    "source data",
+    "scientific integrity",
+    "reproducibility",
+    "spreadsheets",
+    "two-phase sampling",
+    "Horvitz-Thompson estimator",
+    "Nature Portfolio"
+  ],
+  "notes": "Code and tests inside code/ and tests/ are dual-licensed under MIT; protocols, reports, and aggregate JSON outputs are licensed under CC-BY-4.0. Local filesystem paths and external control identifiers were scrubbed prior to release while preserving core scanner, estimator, report, and summary hashes.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rpinho/nature-sourcedata-v2",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+Dual License Notice
+===================
+
+This repository contains both (1) research reports, pre-registered protocols,
+statistical summaries, and documentation, and (2) software code and test suites.
+
+1. Documentation, Protocols, and Aggregate Data Outputs — CC-BY-4.0
+-------------------------------------------------------------------
+All Markdown reports, protocol specifications, manifests, and aggregate JSON
+outputs (`README.md`, `REPORT_V2_SINGLE_KPI.md`, `PROTOCOL_v2_FREEZE.md`,
+`HOLDOUT_PLAN_v2.md`, `RUN_MANIFEST.json`, `results/*.json`, `CITATION.cff`,
+`.zenodo.json`) are licensed under the Creative Commons Attribution 4.0
+International License (CC-BY-4.0).
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary: You are free to share and adapt the material for any purpose, provided
+you give appropriate credit, provide a link to the license, and indicate if
+changes were made.
+
+
+2. Software Source Code and Tests — MIT License
+-----------------------------------------------
+All Python source code and test suites (`code/*.py`, `tests/*.py`) are
+licensed under the MIT License:
+
+Copyright (c) 2026 Ricardo Pinho
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

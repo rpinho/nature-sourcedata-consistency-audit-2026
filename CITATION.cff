@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Nature Portfolio Source Data Discrepancy Census (v2 Single-KPI Study)"
+message: "If you use this protocol, scanner code, or aggregate census results, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "2.0.0"
+date-released: "2026-12-16"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/rpinho/nature-sourcedata-v2"
+keywords:
+  - open science
+  - source data
+  - scientific integrity
+  - spreadsheets
+  - two-phase sampling
+  - Horvitz-Thompson estimator
+abstract: >-
+  Pre-registered single-KPI holdout census estimating the population prevalence of
+  verified displayed numeric, labeling, unit, and sequence-copy discrepancies across
+  open-access Nature Portfolio research articles with public Excel (.xlsx) Source Data
+  workbooks (2018-2025). Across 994 scannable papers (6,098 workbooks) and 511
+  cell-by-cell audited packets, design-unbiased two-phase Horvitz-Thompson prevalence
+  is 10.02% (95% joint bootstrap CI [7.69%, 12.54%]). Raw-cell adjudication was
+  AI-assisted and reviewed by an independent AI blind referee; results release
+  aggregates, frozen code, and synthetic tests only with zero paper identifiers.

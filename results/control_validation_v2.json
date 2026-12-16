@@ -1,0 +1,188 @@
+{
+  "scanner_version": "scan_workbook_v2.0.0",
+  "battery_version": "battery_v2.0.0",
+  "unseen_clean_300": {
+    "total": 300,
+    "false_flags": 0,
+    "fpr": 0.0,
+    "pass": true,
+    "examples": []
+  },
+  "unseen_seeded_120": {
+    "total": 120,
+    "detected": 120,
+    "recall": 1.0,
+    "by_category": {
+      "D1_vertical": 20,
+      "D1_horizontal": 20,
+      "D2": 20,
+      "D3_offset": 20,
+      "D3_shifted": 20,
+      "D4": 20
+    },
+    "pass": true
+  },
+  "adversarial_and_telemetry": {
+    "adv_stacked_blank_benign": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_stacked_subhdr_benign": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_lower_panel_genuine_dup": {
+      "counts": {
+        "D1": 1,
+        "D2": 0,
+        "D3": 0,
+        "D4": 0
+      },
+      "hdr_ok": true,
+      "header_a": "Lower Panel | Inhibitor_Alpha",
+      "header_b": "Lower Panel | Placebo_Beta",
+      "pass": true
+    },
+    "adv_noncontig_blank": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_noncontig_formula": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_noncontig_int": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_noncontig_na": {
+      "flagged": false,
+      "pass": true
+    },
+    "adv_noncontig_d3_gapped": {
+      "flagged": false,
+      "pass": true
+    },
+    "tel_truncated_rows": {
+      "max_row_seen": 5011,
+      "truncated_rows": 1,
+      "truncated_sheets": 1,
+      "pass": true
+    },
+    "tel_truncated_cols": {
+      "max_col_seen": 205,
+      "truncated_cols": 1,
+      "truncated_sheets": 1,
+      "pass": true
+    },
+    "tel_truncated_series": {
+      "eligible_series_seen": 160,
+      "n_series_extracted": 150,
+      "truncated_series": 1,
+      "pass": true
+    },
+    "tel_hits_truncated": {
+      "d1_count": 200,
+      "hits_truncated": {
+        "D1": true,
+        "D2": false,
+        "D3": false,
+        "D4": false
+      },
+      "extra_d1": 100,
+      "pass": true
+    },
+    "tel_d3_high_freq_drop": {
+      "d3_dropped_high_freq_vals": 12,
+      "pass": true
+    },
+    "tel_zero_series_reasons": {
+      "observed": {
+        "no_numeric": "no_numeric",
+        "all_formulas": "all_formulas",
+        "all_monotonic": "all_monotonic",
+        "all_integer_sparse": "all_integer_sparse",
+        ">50pct_zero_matrix": ">50pct_zero_matrix"
+      },
+      "pass": true
+    }
+  },
+  "real_positive_controls": {
+    "springmann_2018": {
+      "triggered": [
+        "D1",
+        "D4"
+      ],
+      "counts": {
+        "D1": 1,
+        "D2": 0,
+        "D3": 0,
+        "D4": 1
+      },
+      "pass": true
+    },
+    "wang_2021": {
+      "triggered": [
+        "D1",
+        "D3"
+      ],
+      "counts": {
+        "D1": 1,
+        "D2": 0,
+        "D3": 3,
+        "D4": 0
+      },
+      "pass": true
+    },
+    "yu_2022": {
+      "triggered": [
+        "D1"
+      ],
+      "counts": {
+        "D1": 1,
+        "D2": 0,
+        "D3": 0,
+        "D4": 0
+      },
+      "pass": true
+    }
+  },
+  "medical_battery_v2": {
+    "battery_version": "battery_v2.0.0",
+    "core_v2_locked": [
+      "M1",
+      "M2",
+      "M3_inline",
+      "M4"
+    ],
+    "clean_100": {
+      "total": 100,
+      "false_positives": 0,
+      "pass": true,
+      "examples": []
+    },
+    "seeded_40": {
+      "detected": {
+        "M1": 10,
+        "M2": 10,
+        "M3_inline": 10,
+        "M4": 10
+      },
+      "total": 40,
+      "pass": true
+    },
+    "diag_m3_header_segregated": true,
+    "method_coupled_detected": true,
+    "pass": true
+  },
+  "pmc_s3_v2": {
+    "latest_xml": "PMC9999999.2/PMC9999999.2.xml",
+    "statuses": {
+      "supp_data_1.xlsx": "ok",
+      "huge_data.xlsx": "size_skip",
+      "missing_file.xlsx": "not_in_s3"
+    },
+    "pass": true
+  },
+  "all_gates_passed": true
+}

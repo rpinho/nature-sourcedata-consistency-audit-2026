@@ -1,0 +1,236 @@
+{
+  "study_id": "census_v2_single_kpi_2026",
+  "primary_track": "Arm A1 - Open-Access Nature Portfolio Source Data (.xlsx)",
+  "sampling_seed": 20261217,
+  "denominator_accounting": {
+    "openalex_candidates_seen": 8309,
+    "excluded_v1_overlap_prefilter": 2313,
+    "articles_sampled_disjoint": 3172,
+    "excluded_post_download_hash_overlap": 0,
+    "excluded_non_research_publisher_meta": 349,
+    "publisher_article_types_observed": {
+      "News And Views": 31,
+      "News": 96,
+      "Comment": 96,
+      "Article": 2347,
+      "Letter": 267,
+      "Brief Communications Arising": 1,
+      "Analysis": 35,
+      "Brief Communication": 71,
+      "Year in Review": 6,
+      "Perspective": 12,
+      "Research Highlight": 26,
+      "Technical Report": 43,
+      "Resource": 22,
+      "World View": 7,
+      "Correspondence": 58,
+      "Q&A": 1,
+      "Consensus Statement": 1,
+      "Research Briefing": 9,
+      "Matters Arising": 3,
+      "Patents": 12,
+      "People": 2,
+      "Career Feature": 8,
+      "Feature": 3,
+      "Addendum": 2,
+      "Viewpoint": 2,
+      "Review Article": 2,
+      "Policy Brief": 8,
+      "Why it matters": 1
+    },
+    "eligible_research_articles": 2823,
+    "articles_html_error_or_not_retrievable": 0,
+    "articles_ok_no_sd": 1795,
+    "articles_with_sd_links": 1028,
+    "articles_lost_all_wbs_size_skip": 33,
+    "articles_lost_all_wbs_parse_err": 1,
+    "articles_lost_all_wbs_not_retrievable": 0,
+    "N_scan_scannable_papers": 994,
+    "workbooks_discovered_eligible": 6190,
+    "workbooks_scanned_ok": 6098,
+    "workbooks_size_skip_gt20mb": 82,
+    "workbooks_parse_err": 10,
+    "workbooks_http_or_not_retrievable": 0
+  },
+  "telemetry_and_truncation": {
+    "workbooks_truncated_rows_gt5000": 649,
+    "workbooks_truncated_cols_gt200": 150,
+    "workbooks_truncated_series_gt150": 158,
+    "workbooks_truncated_any_sheet": 810,
+    "workbooks_hits_truncated_gt200": 12,
+    "workbooks_zero_series": 1844,
+    "zero_series_reason_counts": {
+      "all_integer_sparse": 414,
+      "all_monotonic": 72,
+      "no_numeric": 1303,
+      "all_formulas": 7,
+      ">50pct_zero_matrix": 48
+    }
+  },
+  "raw_scanner_alerts": {
+    "papers_flagged_raw": 311,
+    "N_scan": 994,
+    "raw_paper_alert_rate": 0.312877,
+    "raw_paper_wilson_95ci": [
+      0.28482,
+      0.342375
+    ],
+    "raw_paper_clopper_pearson_95ci": [
+      0.28414,
+      0.342728
+    ],
+    "workbooks_flagged_raw": 442,
+    "papers_by_check": {
+      "D1": 178,
+      "D2": 30,
+      "D3": 128,
+      "D4": 70
+    },
+    "workbooks_by_check": {
+      "D1": 226,
+      "D2": 41,
+      "D3": 142,
+      "D4": 99
+    }
+  },
+  "phase2_audit": {
+    "strata_N": {
+      "S1_FLAG_D2": 30,
+      "S2_FLAG_D3_NO_D2": 123,
+      "S3_FLAG_D4_ONLY_OR_D1D4": 50,
+      "S4_FLAG_D1_ONLY": 108,
+      "S5_UNFLAG_LIMITED": 479,
+      "S6_UNFLAG_CLEAN": 204
+    },
+    "strata_n": {
+      "S1_FLAG_D2": 30,
+      "S2_FLAG_D3_NO_D2": 123,
+      "S3_FLAG_D4_ONLY_OR_D1D4": 50,
+      "S4_FLAG_D1_ONLY": 108,
+      "S5_UNFLAG_LIMITED": 100,
+      "S6_UNFLAG_CLEAN": 100
+    },
+    "total_audited_packets": 511,
+    "flagged_audited": 311,
+    "unflagged_audited": 200,
+    "E1_sampled_trigger": {
+      "confirmed": 56,
+      "benign": 252,
+      "unresolved": 3,
+      "ppv_point": 0.180064,
+      "wilson_95ci": [
+        0.141346,
+        0.22659
+      ],
+      "clopper_pearson_95ci": [
+        0.13898,
+        0.227365
+      ]
+    },
+    "E2_flagged_paper_level": {
+      "confirmed": 73,
+      "benign": 235,
+      "unresolved": 3,
+      "ppv_point": 0.234727,
+      "wilson_95ci": [
+        0.191036,
+        0.284891
+      ],
+      "clopper_pearson_95ci": [
+        0.188741,
+        0.285845
+      ]
+    },
+    "unflagged_skim": {
+      "confirmed": 9,
+      "benign": 191,
+      "unresolved": 0,
+      "fnr_point": 0.045,
+      "wilson_95ci": [
+        0.023853,
+        0.083297
+      ],
+      "clopper_pearson_95ci": [
+        0.02078,
+        0.083703
+      ]
+    },
+    "by_stratum_e2": {
+      "S1_FLAG_D2": {
+        "BENIGN_OR_EXPLAINED": 19,
+        "CONFIRMED_DISCREPANCY": 11
+      },
+      "S2_FLAG_D3_NO_D2": {
+        "BENIGN_OR_EXPLAINED": 101,
+        "CONFIRMED_DISCREPANCY": 21,
+        "UNRESOLVED": 1
+      },
+      "S3_FLAG_D4_ONLY_OR_D1D4": {
+        "BENIGN_OR_EXPLAINED": 39,
+        "CONFIRMED_DISCREPANCY": 10,
+        "UNRESOLVED": 1
+      },
+      "S4_FLAG_D1_ONLY": {
+        "BENIGN_OR_EXPLAINED": 76,
+        "CONFIRMED_DISCREPANCY": 31,
+        "UNRESOLVED": 1
+      },
+      "S5_UNFLAG_LIMITED": {
+        "BENIGN_OR_EXPLAINED": 97,
+        "CONFIRMED_DISCREPANCY": 3
+      },
+      "S6_UNFLAG_CLEAN": {
+        "BENIGN_OR_EXPLAINED": 94,
+        "CONFIRMED_DISCREPANCY": 6
+      }
+    },
+    "E3_incidental_quarantined_count": 2
+  },
+  "single_headline_kpi": {
+    "definition": "Design-unbiased Two-Phase Horvitz-Thompson population prevalence (E2_full) of papers with >=1 CONFIRMED_DISCREPANCY among scannable OA Source Data .xlsx papers",
+    "n_hat_confirmed": 99.61,
+    "k_direct_equiv": 100,
+    "N_scan": 994,
+    "point_estimate": 0.100211,
+    "point_estimate_pct": 10.02,
+    "ht_stratified_se": 0.008721,
+    "wilson_95ci": [
+      0.083055,
+      0.120445
+    ],
+    "clopper_pearson_95ci": [
+      0.082606,
+      0.121006
+    ],
+    "joint_bootstrap_95ci": [
+      0.076901,
+      0.125392
+    ],
+    "joint_bootstrap_details": {
+      "n_boot": 20000,
+      "mean": 0.100224,
+      "ci95_percentile": [
+        0.076901,
+        0.125392
+      ]
+    },
+    "estimated_scanner_sensitivity": 0.732858
+  },
+  "sensitivity_bounds": {
+    "confirmed_plus_unresolved": {
+      "n_hat": 102.61,
+      "point_estimate": 0.103229,
+      "joint_bootstrap_95ci": [
+        0.079979,
+        0.128803
+      ]
+    },
+    "missingness_sd_retrieval_bounds": {
+      "n_with_sd_links": 1028,
+      "n_sd_lost_unscanned": 34,
+      "lower_bound_lost_zero": 0.096897,
+      "matched_stratum_imputed": 0.100211,
+      "upper_bound_lost_all_confirmed": 0.129971
+    }
+  }
+}
